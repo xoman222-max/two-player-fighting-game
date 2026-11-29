@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEON CLASH — Fists of the Rift</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b0714; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #120e2a; }
+  #status { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  #help { color: #8f86b8; font: 13px sans-serif; text-align: center; padding: 8px; }
+  #help b { color: #ffd23f; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="NEON CLASH fighting game"></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+  <p id="help"><b>P1</b> A/D move · W jump · S block · F punch · G kick · H special &nbsp;—&nbsp; <b>P2</b> Arrow keys · J punch · K kick · L special &nbsp;—&nbsp; Esc pause · M mute</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
